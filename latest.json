@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "version": "1.6.5",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/Ankurkumarb3/ognam-app-downloads/releases/download/v1.6.5/OGNAM_GLOBAL_ACCOUNTS.apk",
+  "sha256": "78bff50832c5943b81883e29a1ce7bdeb7a3163b671cacd23316e4bbfe7893ac",
+  "bytes": 13388453,
+  "notes": "App updates is available directly on the home page. Downloads are checked before Android opens the installer. Accounting downloads are private and contain only permitted ledgers."
+}
