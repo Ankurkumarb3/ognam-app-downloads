@@ -6,7 +6,7 @@ Official Android app releases for OGNAM GLOBAL ACCOUNTS.
 
 [Download the latest Android APK](https://github.com/Ankurkumarb3/ognam-app-downloads/releases/latest/download/OGNAM_GLOBAL_ACCOUNTS.apk)
 
-The first release is being prepared. The download becomes available when its APK has been published.
+[Release history and update notes](https://github.com/Ankurkumarb3/ognam-app-downloads/releases)
 
 ## Install or update
 
